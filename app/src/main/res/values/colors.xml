@@ -1,0 +1,6 @@
+<resources>
+    <color name="primary">#1E88E5</color>
+    <color name="primaryVariant">#1565C0</color>
+    <color name="secondary">#FBC02D</color>
+    <color name="white">#FFFFFF</color>
+</resources>
